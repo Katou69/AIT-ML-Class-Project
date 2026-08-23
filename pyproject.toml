@@ -1,5 +1,5 @@
 [project]
-name = "python-project-starter"
+name = "ml-project-starter"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
@@ -32,5 +32,5 @@ dev = [
 package = true
 
 [project.scripts]
-python-project-starter = "project:cli"
+ml-project-starter = "project:cli"
 

@@ -6,7 +6,7 @@
 	"service": "dev",
 	"overrideCommand": true,
     // "runServices": ["psql"],
-	"workspaceFolder": "/Projects/${localWorkspaceFolderBasename}",
+	"workspaceFolder": "/Projects/ml-project-starter",
     "remoteUser": "ubuntu",
     "updateRemoteUserUID": true,
 	"shutdownAction": "stopCompose",
